@@ -53,11 +53,13 @@ function App() {
     <IdiomaContext value={idioma}>
       <div className={`min-h-screen bg-gray-50 text-gray-800 ${oscuro ? 'dark' : ''} dark:bg-gray-900 dark:text-gray-300`}>
 
-        <ThemeToggle oscuro={oscuro} cambiarTema={cambiarTema} />
-        <LanguageToggle idioma={idioma} cambiarIdioma={cambiarIdioma} />
+        <Navbar>
+          <ThemeToggle oscuro={oscuro} cambiarTema={cambiarTema} />
+          <LanguageToggle idioma={idioma} cambiarIdioma={cambiarIdioma} />
+        </Navbar>
 
-        <Navbar />
         <Header nombre="Daniel Díaz Millán" titulo={idioma === 'es' ? 'Desarrollador Web' : 'Web Developer'} />
+        
         <main className='max-w-3xl mx-auto px-6 pb-16'>
           <About />
           <Experience />
