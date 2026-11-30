@@ -18,7 +18,7 @@ function Navbar({ children }) {
     return (
         <nav className="sticky top-0 z-50 bg-white/70 dark:bg-gray-900/70 backdrop-blur border-b border-gray-200 dark:border-gray-800">
             <div className="max-w-3xl mx-auto px-6 h-14 flex items-center justify-between">
-                <ul className="flex gap-6 text-sm font-medium">
+                <ul className="hidden md:flex gap-6 text-sm font-medium">
                     {secciones.map((seccion) => (
                         <li key={seccion.id}>
                             <a 
@@ -30,7 +30,7 @@ function Navbar({ children }) {
                         </li>
                     ))}
                 </ul>
-                <div className="flex gap-2">
+                <div className="ml-auto flex gap-2">
                     {children}
                 </div>
             </div>
