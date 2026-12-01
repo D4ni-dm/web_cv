@@ -11,6 +11,7 @@ import ThemeToggle from './components/ThemeToggle.jsx'
 import GitHubRepos from './components/GitHubRepos.jsx'
 import LanguageToggle from './components/LanguageToggle.jsx'
 import Navbar from './components/Navbar.jsx'
+import { Analytics } from "@vercel/analytics/next"
 
 function App() {
   const [oscuro, setOscuro] = useState(() => {
@@ -68,6 +69,7 @@ function App() {
           <Projects />
           <GitHubRepos />
           <Contact />
+          <Analytics />
         </main>
       </div>
     </IdiomaContext>
