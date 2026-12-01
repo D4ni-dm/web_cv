@@ -2,7 +2,7 @@
 
 Mi currículum como aplicación web, hecho con React. Además de mostrar mi experiencia y formación, sirve como demostración de lo que sé hacer.
 
-**🔗 Demo: [web-cv-theta-nine.vercel.app](https://web-cv-theta-nine.vercel.app/)**
+**🔗 Demo: [web-cv-theta-nine.vercel.app](https://danieldiazmillan.vercel.app/)**
 ![Captura del currículum web](docs/captura.png)
 
 ## Funcionalidades

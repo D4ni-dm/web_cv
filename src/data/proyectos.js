@@ -18,7 +18,7 @@ const proyectos = [
             "Git",
         ],
         repo: "https://github.com/D4ni-dm/web_cv",
-        demo: "https://web-cv-theta-nine.vercel.app/",
+        demo: "https://danieldiazmillan.vercel.app/",
     },
 ];
 
