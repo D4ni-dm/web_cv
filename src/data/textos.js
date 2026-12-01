@@ -21,6 +21,9 @@ const textos = {
             'He aprendido sobre diferentes lenguajes de programación: JavaScript, Java, PHP...; y frameworks como React, con el cual disfruto especialmente.',
             'Busco mi primera oportunidad para poder trabajar en un equipo, seguir aprendiendo y crecer como desarrollador.',
         ],
+        
+        abrirMenu: 'Abrir menú',
+        cerrarMenu: 'Cerrar menú',
     },
     en: {
         sobreMi: 'About me',
@@ -44,6 +47,9 @@ const textos = {
             'I have learned several programming languages, such as JavaScript, Java and PHP, and frameworks like React, which I especially enjoy.',
             "I'm looking for my first opportunity to work in a team, keep learning and grow as a developer.",
         ],
+
+        abrirMenu: 'Open menu',
+        cerrarMenu: 'Close menu',
     },
 }
 
